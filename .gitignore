@@ -1,0 +1,17 @@
+.venv/
+.tmp/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.kaggle/
+access_token
+access_token.txt
+kaggle.json
+data/
+artifacts/
+runs/
+vendor/
+*.tar.gz
+*.zip
