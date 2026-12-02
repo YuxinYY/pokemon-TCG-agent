@@ -5,6 +5,7 @@ charset-normalizer==3.5.3
 colorama==0.4.6
 fastjsonschema==2.22.3
 idna==3.20
+iniconfig==2.3.1
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 jupyter_core==5.9.1
@@ -17,7 +18,10 @@ mdurl==0.1.2
 nbformat==5.11.1
 packaging==26.4
 platformdirs==4.14.9
+pluggy==1.7.0
 protobuf==7.36.2
+Pygments==2.21.0
+pytest==9.2.0
 python-dateutil==4.0.0
 python-dotenv==1.2.4
 python-slugify==9.2.0
