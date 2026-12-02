@@ -1,16 +1,48 @@
-# Python
+.venv/
+.tmp/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-.venv/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
 
-# Generated artifacts
-replays/*
-!replays/.gitkeep
-models/*
-!models/.gitkeep
-
-# Local configuration
+# Local credentials and configuration
 .env
 .env.*
 !.env.example
+.kaggle/
+access_token
+access_token.txt
+kaggle.json
+
+# Organizer-provided files and deck recipes; obtain locally from Kaggle.
+/data/
+/sdk/cg/
+/agent/deck.csv
+/decks/
+
+# Generated outputs. Own model weights are excluded for repository size,
+# not because the competition defines them as Pokemon Elements.
+/artifacts/
+/runs/
+/vendor/
+/checkpoints/
+/logs/
+/outputs/
+/tensorboard/
+/models/*
+!/models/.gitkeep
+/replays/*
+!/replays/.gitkeep
+/build/
+/dist/
+*.tar.gz
+*.zip
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db

@@ -1,10 +1,15 @@
 # pokemon-TCG-agent
 
+Obtain the competition files from the [Kaggle data page](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/data)
+after accepting the rules. Place the provided sample submission's `cg/` directory
+in `sdk/cg/` and a valid 60-card deck at `agent/deck.csv`. These competition
+assets are ignored by Git and must be kept local. The commands below require them.
+
 The agent supports an optional local Qwen3 0.6B model via Ollama. Install Ollama,
 start its server, and run `ollama pull qwen3:0.6b`. To try a local game:
 
 ```sh
-PTCG_USE_LLM=1 PYTHONPATH=sdk:agent python -B sdk/smoke_test.py
+PTCG_USE_LLM=1 PYTHONPATH=sdk:agent python -B experiments/smoke_test.py
 ```
 
 Without `PTCG_USE_LLM=1`, or if the model fails or gives invalid indices, the
@@ -44,7 +49,7 @@ and a single baseline do not establish competitive strength.
 Use the trained policy in the local smoke test with:
 
 ```sh
-PTCG_CHECKPOINT=models/policy.json PYTHONPATH=sdk:agent python -B sdk/smoke_test.py
+PTCG_CHECKPOINT=models/policy.json PYTHONPATH=sdk:agent python -B experiments/smoke_test.py
 ```
 
 The checkpoint takes precedence over Qwen for single-choice decisions; other
