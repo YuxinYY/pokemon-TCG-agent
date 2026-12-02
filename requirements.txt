@@ -1,0 +1,2 @@
+# Add local experimentation dependencies here. The competition runtime provides cg.
+pytest>=8.0
