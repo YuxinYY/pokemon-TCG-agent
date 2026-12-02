@@ -14,7 +14,7 @@ def main() -> None:
         )
     try:
         for step in range(1, 1001):
-            if observation.get("select") is None:
+            if observation.get("select") is None or not observation["select"]["option"]:
                 print(f"Battle ended after {step - 1} selections.")
                 break
             action = agent(observation)

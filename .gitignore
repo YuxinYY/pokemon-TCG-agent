@@ -12,3 +12,5 @@ models/*
 
 # Local configuration
 .env
+.env.*
+!.env.example
