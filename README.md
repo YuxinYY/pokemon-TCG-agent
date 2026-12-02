@@ -8,6 +8,9 @@ https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge
 Python 3.12，依赖安装在 `.venv`，版本记录在 `requirements.txt`。
 Kaggle 凭据保留在用户目录 `.kaggle/access_token`，不复制到项目。
 `.gitignore` 排除凭据、下载资料、运行产物和第三方源码。
+官方 SDK 的 `sdk/cg/` 和 `agent/deck.csv` 也保留为本地文件；
+牌组可从官方示例复制，勿把它们加入公开仓库。
+模型产物默认忽略是为了控制仓库体积，不代表比赛规则禁止公开自训练权重。
 
 ```powershell
 python -m venv .venv
